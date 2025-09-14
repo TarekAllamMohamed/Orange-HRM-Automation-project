@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2025-09-14T00:37:31.029617" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="D:\OrangeHRM application\Tests">
+<suite id="s1-s1" name="OrangeHRM TestSuite" source="D:\OrangeHRM application\Tests\OrangeHRM_TestSuite.robot">
+<kw name="Open Browser To Login Page" type="SETUP">
+<msg time="2025-09-14T00:37:31.394285" level="FAIL">No keyword with name 'Open Browser To Login Page' found. Did you mean:
+    Login_Keywords.Open Browser To Login</msg>
+<status status="FAIL" start="2025-09-14T00:37:31.394228" elapsed="0.000113">No keyword with name 'Open Browser To Login Page' found. Did you mean:
+    Login_Keywords.Open Browser To Login</status>
+</kw>
+<test id="s1-s1-t1" name="Create Employee (PIM Module)" line="16">
+<tag>smoke</tag>
+<status status="FAIL" start="2025-09-14T00:37:31.394461" elapsed="0.000357">Parent suite setup failed:
+No keyword with name 'Open Browser To Login Page' found. Did you mean:
+    Login_Keywords.Open Browser To Login</status>
+</test>
+<test id="s1-s1-t2" name="Search Employee" line="23">
+<tag>regression</tag>
+<status status="FAIL" start="2025-09-14T00:37:31.395690" elapsed="0.000329">Parent suite setup failed:
+No keyword with name 'Open Browser To Login Page' found. Did you mean:
+    Login_Keywords.Open Browser To Login</status>
+</test>
+<test id="s1-s1-t3" name="Create Vacancy (Recruitment Module)" line="31">
+<tag>smoke</tag>
+<status status="FAIL" start="2025-09-14T00:37:31.396953" elapsed="0.000366">Parent suite setup failed:
+No keyword with name 'Open Browser To Login Page' found. Did you mean:
+    Login_Keywords.Open Browser To Login</status>
+</test>
+<test id="s1-s1-t4" name="Add Candidate" line="38">
+<tag>regression</tag>
+<status status="FAIL" start="2025-09-14T00:37:31.398106" elapsed="0.000294">Parent suite setup failed:
+No keyword with name 'Open Browser To Login Page' found. Did you mean:
+    Login_Keywords.Open Browser To Login</status>
+</test>
+<test id="s1-s1-t5" name="Create System User and Login" line="46">
+<tag>smoke</tag>
+<status status="FAIL" start="2025-09-14T00:37:31.399092" elapsed="0.000267">Parent suite setup failed:
+No keyword with name 'Open Browser To Login Page' found. Did you mean:
+    Login_Keywords.Open Browser To Login</status>
+</test>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-09-14T00:37:31.400124" elapsed="0.000146"/>
+</kw>
+<status status="FAIL" start="2025-09-14T00:37:31.057065" elapsed="0.343259">Suite setup failed:
+No keyword with name 'Open Browser To Login Page' found. Did you mean:
+    Login_Keywords.Open Browser To Login</status>
+</suite>
+<status status="FAIL" start="2025-09-14T00:37:31.031102" elapsed="0.370150"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="5" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="2" skip="0">regression</stat>
+<stat pass="0" fail="3" skip="0">smoke</stat>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="0" fail="5" skip="0">Tests</stat>
+<stat name="OrangeHRM TestSuite" id="s1-s1" pass="0" fail="5" skip="0">Tests.OrangeHRM TestSuite</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-09-14T00:37:31.380736" level="ERROR">Error in file 'D:\OrangeHRM application\resources\Keywords\Login_Keywords.robot' on line 3: Setting 'Suite Setup' is not allowed in resource file.</msg>
+<msg time="2025-09-14T00:37:31.381070" level="ERROR">Error in file 'D:\OrangeHRM application\resources\Keywords\Login_Keywords.robot' on line 4: Setting 'Suite Teardown' is not allowed in resource file.</msg>
+</errors>
+</robot>
